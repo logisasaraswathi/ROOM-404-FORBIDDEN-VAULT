@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROOM 404 | Final Vault</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="center-page">
+<div class="panel vault-panel">
+  <p class="eyebrow">FINAL SECURITY SYSTEM</p>
+  <h1>THE FINAL VAULT</h1>
+  <p class="story">All five security systems have been cleared. Enter the collected password.</p>
+
+  <div class="key-panel vault-keys">
+    <div class="key-heading">YOUR COLLECTED KEYS</div>
+    <div class="key-slots" id="vault-key-slots"></div>
+  </div>
+
+  <div class="vault-icon">▣</div>
+  <input id="vault-password" class="answer-input"
+         type="text" placeholder="ENTER 5-DIGIT PASSWORD"
+         maxlength="5" autocomplete="off" inputmode="numeric">
+  <button class="btn" onclick="openVault()">UNLOCK VAULT</button>
+  <p id="vault-message" class="warning"></p>
+  <p class="muted small">A wrong password will permanently end this mission.</p>
+</div>
+
+<div id="popup" class="popup-overlay">
+  <div class="popup-card">
+    <div class="popup-icon">🔓</div>
+    <p class="eyebrow">FINAL SECURITY SYSTEM</p>
+    <h1>VAULT OPENING</h1>
+    <div class="popup-number">ACCESS GRANTED</div>
+    <p>WELCOME TO THE FINAL VAULT</p>
+  </div>
+</div>
+<script src="js/vault.js"></script>
+</body>
+</html>
